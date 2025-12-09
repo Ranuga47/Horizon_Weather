@@ -1,0 +1,41 @@
+name: horizon_weather1
+description: "A new Flutter project."
+publish_to: "none"
+version: 0.1.0
+
+environment:
+  sdk: ^3.10.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  provider: ^6.1.1
+
+  http: ^1.2.0
+
+  sqflite: ^2.3.2
+  path: ^1.9.0
+
+  # Location
+  geolocator: ^11.0.0
+  permission_handler: ^11.3.0
+
+  # UI & Animations
+  fl_chart: ^0.66.2
+  lottie: ^3.1.0
+  google_fonts: ^6.1.0
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/animations/rain.json
+    - assets/animations/cloudy.json
+    - assets/animations/sunny.json
+    - assets/animations/snow.json
